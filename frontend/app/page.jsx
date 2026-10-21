@@ -19,7 +19,7 @@ export default function HomePage() {
         </h2>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">  
         <a
-  href="https://your-travel-recommendation-website.com"
+  href="https://beliketravellerrecommendation.vercel.app/"
   target="_blank"
   rel="noopener noreferrer"
   className="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition block"
@@ -50,27 +50,12 @@ export default function HomePage() {
   beautiful and share-worthy.
             </p>
           </Link>
-
-          <Link
-            href="/ai-assistant"
-            className="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition"
-          >
-             <img src="http://artificial-intelligence.in/wp-content/uploads/2024/01/Chatbots-and-Virtual-Assistants-The-AI-in-Your-Pocket-2024.jpg" alt="Editing Services" className="w-full h-48 object-cover rounded-lg mb-3"/>
-            <h3 className="text-xl font-semibold mb-2">AI Travel Assistant</h3>
-            <p>
-              Get AI-powered recommendations for trips, stays, and activities.
-            </p>
-          </Link>
-
-      
-
         <Link
   href="/travelreels"
   className="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition"
 >
   <img
-    src="https://www.infoflick.com/news_images/2026/04/top-10-places-to-visit-in-karnataka-complete-travel-guide1776154718.jpeg"
-    alt="Travel Reels"
+    src="https://uploads-ssl.webflow.com/637b64a58832c57934e9f106/63f32a5b700f68706e5886f4_9-types-of-instagram-reels-to-attract-new-followers.png"
     className="w-full h-48 object-cover rounded-lg mb-3"
   />
 
@@ -81,14 +66,7 @@ export default function HomePage() {
   </p>
 </Link>
 
-          <Link
-            href="/reviews"
-            className="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition"
-          >
-             <img src="https://cdn.futura-sciences.com/sources/images/G%C3%A9olocalisation%20sur%20une%20carte%20via%20GPS.jpeg" alt="Editing Services" className="w-full h-48 object-cover rounded-lg mb-3"/>
-            <h3 className="text-xl font-semibold mb-2">Location</h3>
-            <p>Easily navigate and explore destinations with maps, routes, and location insights.</p>
-          </Link>
+         
         </div>
       </section>
 
